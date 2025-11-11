@@ -1,0 +1,84 @@
+@import url(style.css);
+
+.carita-feliz{
+  display: grid;
+
+  background-color: yellow;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+  grid-template-areas: ". . . . . . . . . . . . . . . . . . . ."
+                       ". . ojoi ojoi ojoi . . . . . . . . . . ojod ojod ojod . ."
+                       ". . ojoi ojoi ojoi . . . . . . . . . . ojod ojod ojod . ."
+                       ". . ojoi ojoi ojoi . . . . . . . . . . ojod ojod ojod . ."
+                       ". . ojoi ojoi ojoi . . . . . . . . . . ojod ojod ojod . ."
+                       ". . ojoi ojoi ojoi . . . . . . . . . . ojod ojod ojod . ."
+                       ". . ojoi ojoi ojoi . . . . . . . . . . ojod ojod ojod . ."
+                       ". . . . . . . . nariz nariz nariz nariz . . . . . . . ."
+                       ". . . . . . . . nariz nariz nariz nariz . . . . . . . ."
+                       ". . bocaa bocaa . . . . nariz nariz nariz nariz . . . . bocab bocab . ."
+                       ". . bocaa bocaa . . . . nariz nariz nariz nariz . . . . bocab bocab . ."
+                       ". . bocaa bocaa . . . . . . . . . . . . bocab bocab . ."
+                       ". . bocaa bocaa bocac bocac . . . . . . . . bocad bocad bocab bocab . ."
+                       ". . . . bocac bocac . . . . . . . . bocad bocad . . . ."
+                       ". . . . bocac bocac . . . . . . . . bocad bocad . . . ."
+                       ". . . . bocac bocac bocae bocae bocae bocae bocae bocae bocae bocae bocad bocad . . . ."
+                       ". . . . . . bocae bocae bocae bocae bocae bocae bocae bocae . . . . . ."
+                       ". . . . . . bocae bocae bocae bocae bocae bocae bocae bocae . . . . . ."
+                       ". . . . . . bocae bocae bocae bocae bocae bocae bocae bocae . . . . . ."
+
+}
+
+.ojoi{
+  grid-area: ojoi;
+  background-color: rgb(51, 91, 163);
+}
+
+.ojod{
+  grid-area: ojod;
+  background-color: rgb(51, 91, 163);
+}
+
+.nariz{
+  grid-area: nariz;
+  background-color: rgb(181, 159, 71);
+}
+
+.bocaa{
+  grid-area: bocaa;
+  background-color: rgb(181, 71, 71);
+}
+
+.bocab{
+  grid-area: bocab;
+  background-color: rgb(181, 71, 71);
+}
+
+.bocac{
+  grid-area: bocac;
+  background-color: rgb(181, 71, 71);
+}
+
+.bocad{
+  grid-area: bocad;
+  background-color: rgb(181, 71, 71);
+}
+
+.bocae{
+  grid-area: bocae;
+  background-color: rgb(181, 71, 71);
+}
+
+.bocaf{
+  grid-area: bocaf;
+  background-color: rgb(181, 71, 71);
+}
+
+.bocag{
+  grid-area: bocag;
+  background-color: rgb(181, 71, 71);
+}
+
+.bocah{
+  grid-area: bocah;
+  background-color: rgb(181, 71, 71);
+}

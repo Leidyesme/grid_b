@@ -1,0 +1,29 @@
+@import url(style.css);
+
+.grid-nombres-lineas{
+  display: grid;
+
+  grid-template-columns: repeat(3, fr);
+  grid-template-rows: repeat(3, fr);
+
+  grid-template-columns: [item1] 1fr [item2] 1fr [item3] 1fr [item4] 1fr [item5] 1fr;
+  grid-template-rows: [item1] 1fr [item2] 1fr [item3] 1fr [item4] 1fr [item5] 1fr;;
+
+  }
+.item:nth-child(3){
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  color: white;
+  background-color: brown;
+  grid-row: item1 / item5;
+  grid-column: item2 / item4;
+}
+
+.item:nth-child(6){
+  background-color: steelblue;
+
+  grid-row: item-row4 / item-row5;
+  grid-column: item-row1 / item-row5;
+}

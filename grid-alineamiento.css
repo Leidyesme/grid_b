@@ -1,0 +1,25 @@
+@import url(style.css);
+
+.grid-alineamiento{
+  display: grid;
+  grid-template-columns: repeat(3, 200px);
+  grid-template-rows: repeat(3, 200px);
+
+  /* Alinea los elementos en el eje x*/
+  /* justify-items: stretch;
+  justify-items: start;
+  justify-items: end; */
+  justify-items: center;
+
+  /*Alinea los elementos en el eje y*/
+  /* align-items: stretch;
+  align-items: start;
+  align-items: end; */
+  align-items: center;
+}
+
+:nth-child(2){
+  background-color: brown;
+  justify-self: end;
+  align-self: start;
+}
